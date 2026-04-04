@@ -28,7 +28,6 @@ int main(){
 
     int R[4][4]; 
 
-    // SUMA DE MATRICES
     for(int i=0;i<4;i++){
         for(int j=0;j<4;j++){
             R[i][j] = tablero[i][j] + tablero1[i][j];
