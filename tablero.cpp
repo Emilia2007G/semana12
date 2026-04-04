@@ -26,7 +26,7 @@ int main(){
 
     cout << endl;
 
-    int R[4][4]; // matriz resultado
+    int R[4][4]; 
 
     // SUMA DE MATRICES
     for(int i=0;i<4;i++){
